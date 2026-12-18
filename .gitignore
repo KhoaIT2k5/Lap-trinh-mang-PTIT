@@ -1,1 +1,120 @@
 /Code/LapTrinhMang/build/
+/Code/LapTrinhMang/WS/nbproject/private/
+/Code/JavaApplication7/nbproject/private/
+/Code/WS/nbproject/private/
+/Code/WSCharacterService1/nbproject/private/
+/Code/WSCharacterService1/build/
+/Code/WSCharacterService1/dist/
+/Code/WSCharacterService2/nbproject/private/
+/Code/WSCharacterService2/build/
+/Code/WSCharacterService2/dist/
+/Code/WSDataService1/nbproject/private/
+/Code/WSDataService1/build/
+/Code/WSDataService1/dist/
+/Code/WSDataService2/nbproject/private/
+/Code/WSDataService2/build/
+/Code/WSDataService2/dist/
+/Code/WSObjectService1/nbproject/private/
+/Code/WSObjectService1/build/
+/Code/WSObjectService1/dist/
+/Code/WSObjectService2/nbproject/private/
+/Code/WSObjectService2/build/
+/Code/WSObjectService2/dist/
+/Code/SOAPData1/nbproject/private/
+/Code/SOAPData1/build/
+/Code/SOAPData1/dist/
+/Code/SOAPData2/nbproject/private/
+/Code/SOAPData2/build/
+/Code/SOAPData2/dist/
+/Code/CharacterService1/nbproject/private/
+/Code/SOAPCharacterService1/nbproject/private/
+/Code/SOAPCharacterService1/build/
+/Code/SOAPCharacterService1/dist/
+/Code/SoapCharacter2/nbproject/private/
+/Code/SoapCharacter2/build/
+/Code/SoapCharacter2/dist/
+/Code/SOAPObject1/nbproject/private/
+/Code/SOAPObject1/build/
+/Code/SOAPObject1/dist/
+/Code/SOAPObject2/nbproject/private/
+/Code/SOAPObject2/build/
+/Code/SOAPObject2/dist/
+/Code/SOAPCharacterService2/nbproject/private/
+/Code/SOAPCharacterService2/build/
+/Code/SOAPCharacterService2/dist/
+/Code DB.PTIT/SOAPCharacterService1/build/
+/Code DB.PTIT/SOAPCharacterService1/dist/
+/Code DB.PTIT/SOAPCharacterService1/nbproject/private/
+/Code DB.PTIT/SOAPCharacterService2/build/
+/Code DB.PTIT/SOAPCharacterService2/dist/
+/Code DB.PTIT/SOAPCharacterService2/nbproject/private/
+/Code DB.PTIT/SOAPData1/build/
+/Code DB.PTIT/SOAPData1/dist/
+/Code DB.PTIT/SOAPData1/nbproject/private/
+/Code DB.PTIT/SOAPData2/build/
+/Code DB.PTIT/SOAPData2/dist/
+/Code DB.PTIT/SOAPData2/nbproject/private/
+/Code DB.PTIT/SOAPObject1/build/
+/Code DB.PTIT/SOAPObject1/dist/
+/Code DB.PTIT/SOAPObject1/nbproject/private/
+/Code DB.PTIT/SOAPObject2/build/
+/Code DB.PTIT/SOAPObject2/dist/
+/Code DB.PTIT/SOAPObject2/nbproject/private/
+/Code DB.PTIT/TCP_UDP_RMI/build/
+/Code DB.PTIT/TCP_UDP_RMI/nbproject/private/
+/Code DB.PTIT/WSCharacterService1/build/
+/Code DB.PTIT/WSCharacterService1/dist/
+/Code DB.PTIT/WSCharacterService1/nbproject/private/
+/Code DB.PTIT/WSCharacterService2/build/
+/Code DB.PTIT/WSCharacterService2/dist/
+/Code DB.PTIT/WSCharacterService2/nbproject/private/
+/Code DB.PTIT/WSDataService1/build/
+/Code DB.PTIT/WSDataService1/dist/
+/Code DB.PTIT/WSDataService1/nbproject/private/
+/Code DB.PTIT/WSDataService2/build/
+/Code DB.PTIT/WSDataService2/dist/
+/Code DB.PTIT/WSDataService2/nbproject/private/
+/Code DB.PTIT/WSObjectService1/build/
+/Code DB.PTIT/WSObjectService1/dist/
+/Code DB.PTIT/WSObjectService1/nbproject/private/
+/Code DB.PTIT/WSObjectService2/build/
+/Code DB.PTIT/WSObjectService2/dist/
+/Code DB.PTIT/WSObjectService2/nbproject/private/
+/Code_DB.PTIT/SOAPCharacterService1/build/
+/Code_DB.PTIT/SOAPCharacterService1/dist/
+/Code_DB.PTIT/SOAPCharacterService1/nbproject/private/
+/Code_DB.PTIT/SOAPCharacterService2/build/
+/Code_DB.PTIT/SOAPCharacterService2/dist/
+/Code_DB.PTIT/SOAPCharacterService2/nbproject/private/
+/Code_DB.PTIT/SOAPData1/build/
+/Code_DB.PTIT/SOAPData1/dist/
+/Code_DB.PTIT/SOAPData1/nbproject/private/
+/Code_DB.PTIT/SOAPData2/build/
+/Code_DB.PTIT/SOAPData2/dist/
+/Code_DB.PTIT/SOAPData2/nbproject/private/
+/Code_DB.PTIT/SOAPObject1/build/
+/Code_DB.PTIT/SOAPObject1/dist/
+/Code_DB.PTIT/SOAPObject1/nbproject/private/
+/Code_DB.PTIT/SOAPObject2/build/
+/Code_DB.PTIT/SOAPObject2/dist/
+/Code_DB.PTIT/SOAPObject2/nbproject/private/
+/Code_DB.PTIT/TCP_UDP_RMI/build/
+/Code_DB.PTIT/TCP_UDP_RMI/nbproject/private/
+/Code_DB.PTIT/WSCharacterService1/build/
+/Code_DB.PTIT/WSCharacterService1/dist/
+/Code_DB.PTIT/WSCharacterService1/nbproject/private/
+/Code_DB.PTIT/WSCharacterService2/build/
+/Code_DB.PTIT/WSCharacterService2/dist/
+/Code_DB.PTIT/WSCharacterService2/nbproject/private/
+/Code_DB.PTIT/WSDataService1/build/
+/Code_DB.PTIT/WSDataService1/dist/
+/Code_DB.PTIT/WSDataService1/nbproject/private/
+/Code_DB.PTIT/WSDataService2/build/
+/Code_DB.PTIT/WSDataService2/dist/
+/Code_DB.PTIT/WSDataService2/nbproject/private/
+/Code_DB.PTIT/WSObjectService1/build/
+/Code_DB.PTIT/WSObjectService1/dist/
+/Code_DB.PTIT/WSObjectService1/nbproject/private/
+/Code_DB.PTIT/WSObjectService2/build/
+/Code_DB.PTIT/WSObjectService2/dist/
+/Code_DB.PTIT/WSObjectService2/nbproject/private/
